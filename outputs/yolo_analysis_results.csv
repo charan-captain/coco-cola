@@ -1,0 +1,2 @@
+rowid,modelname,imagefilename,classid,classtext,value,inference,modelrun,processed_flag,storeid,storename,s3path_actual_file,s3path_annotated_file
+1,yolo_activation,IMG-MO9OFIFS-UHCB.jpg,1027,Other Elements branded by Coca-Cola - Table Sticker,Y,1.0,2026-04-23 09:52:34.927353,N,3130710022,SUSELI BAKERY RESTAURANT,april_store_images/IMG-MO9OFIFS-UHCB.jpg,ModelResults/VisibleItem_329/IMG-MO9OFIFS-UHCB.jpg

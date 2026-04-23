@@ -1,0 +1,429 @@
+2026-04-22 14:24:48,254 - INFO - Loaded config from config.json
+2026-04-22 14:24:48,254 - INFO - Loaded prompt from data/prompts/extended_group1.txt
+2026-04-22 14:24:48,254 - INFO - ============================================================
+2026-04-22 14:24:48,254 - INFO - LLM ACTIVATION RE-SCORER STARTING
+2026-04-22 14:24:48,254 - INFO -   Model        : gpt-4o
+2026-04-22 14:24:48,254 - INFO -   Threshold    : activation_score < 10
+2026-04-22 14:24:48,254 - INFO -   Subcategories: (1, 2)
+2026-04-22 14:24:48,254 - INFO -   Prompt file  : data/prompts/extended_group1.txt
+2026-04-22 14:24:48,254 - INFO - ============================================================
+2026-04-22 14:24:49,965 - INFO - Found 0 stores with activation_score < 10 in 4/2026
+2026-04-22 14:24:49,965 - INFO - No low-activation stores found. Nothing to do.
+2026-04-22 14:56:38,740 - INFO - Loaded config from config.json
+2026-04-22 14:56:38,740 - INFO - Loaded prompt from data/prompts/extended_group1.txt
+2026-04-22 14:56:38,756 - INFO - ============================================================
+2026-04-22 14:56:38,756 - INFO - LLM ACTIVATION RE-SCORER STARTING
+2026-04-22 14:56:38,756 - INFO -   Model        : gpt-4o
+2026-04-22 14:56:38,756 - INFO -   Threshold    : activation_score < 10
+2026-04-22 14:56:38,756 - INFO -   Subcategories: (1, 2)
+2026-04-22 14:56:38,756 - INFO -   Prompt file  : data/prompts/extended_group1.txt
+2026-04-22 14:56:38,756 - INFO - ============================================================
+2026-04-22 14:56:40,537 - INFO - Found 7 stores with activation_score < 10 in 4/2026
+2026-04-22 14:56:42,360 - INFO - Found 0 images across 7 stores (subcategories (1, 2))
+2026-04-22 14:56:42,360 - INFO - No images found for low-activation stores. Nothing to do.
+2026-04-22 15:04:58,326 - INFO - Loaded config from config.json
+2026-04-22 15:04:58,326 - INFO - Loaded prompt from data/prompts/extended_group1.txt
+2026-04-22 15:04:58,326 - INFO - ============================================================
+2026-04-22 15:04:58,326 - INFO - LLM ACTIVATION RE-SCORER STARTING
+2026-04-22 15:04:58,326 - INFO -   Model        : gpt-4o
+2026-04-22 15:04:58,326 - INFO -   Threshold    : activation_score < 10
+2026-04-22 15:04:58,326 - INFO -   Subcategories: (1, 2)
+2026-04-22 15:04:58,326 - INFO -   Prompt file  : data/prompts/extended_group1.txt
+2026-04-22 15:04:58,326 - INFO - ============================================================
+2026-04-22 15:05:00,071 - INFO - Found 7 stores with activation_score < 10 in 4/2026
+2026-04-22 15:05:01,808 - INFO - Found 39 images across 7 stores (category_id IN (1, 2))
+2026-04-22 15:05:03,199 - INFO - Using stagingid: 246
+2026-04-22 15:05:03,542 - INFO - Temp dir: C:\Users\asus\AppData\Local\Temp\tmpep1b16pq
+2026-04-22 15:05:03,957 - WARNING - File not found in S3: img_1767962143293_7177.jpg
+2026-04-22 15:05:04,037 - WARNING - File not found in S3: img_1767962141762_9843.jpg
+2026-04-22 15:05:04,114 - WARNING - File not found in S3: img_1767962144812_9566.jpg
+2026-04-22 15:05:04,204 - WARNING - File not found in S3: img_1767962146256_4806.jpg
+2026-04-22 15:05:05,989 - WARNING - File not found in S3: img_1768926561281_8029.jpg
+2026-04-22 15:05:06,086 - WARNING - File not found in S3: img_1768926556421_2855.jpg
+2026-04-22 15:05:06,162 - WARNING - File not found in S3: img_1768926554602_3806.jpg
+2026-04-22 15:05:06,260 - WARNING - File not found in S3: img_1768926559862_3078.jpg
+2026-04-22 15:05:06,608 - INFO - Downloaded 10/39 images
+2026-04-22 15:05:06,698 - WARNING - File not found in S3: img_1768926537681_7773.jpg
+2026-04-22 15:05:06,780 - WARNING - File not found in S3: img_1768926536231_5679.jpg
+2026-04-22 15:05:06,864 - WARNING - File not found in S3: img_1768926540739_3730.jpg
+2026-04-22 15:05:06,957 - WARNING - File not found in S3: img_1768926539366_8204.jpg
+2026-04-22 15:05:07,408 - WARNING - File not found in S3: img_1768300817562_4331.jpg
+2026-04-22 15:05:07,501 - WARNING - File not found in S3: img_1768300823795_6875.jpg
+2026-04-22 15:05:07,585 - WARNING - File not found in S3: img_1768300820637_4627.jpg
+2026-04-22 15:05:07,661 - WARNING - File not found in S3: img_1768300819185_1800.jpg
+2026-04-22 15:05:07,761 - WARNING - File not found in S3: img_1768300816190_4358.jpg
+2026-04-22 15:05:08,844 - WARNING - File not found in S3: img_1767618606487_4173.jpg
+2026-04-22 15:05:08,935 - WARNING - File not found in S3: img_1767618600211_8659.jpg
+2026-04-22 15:05:09,030 - WARNING - File not found in S3: img_1767618604395_3909.jpg
+2026-04-22 15:05:09,123 - WARNING - File not found in S3: img_1767618602270_5631.jpg
+2026-04-22 15:05:09,500 - INFO - Download complete: 18/39 successful, 21 failed
+2026-04-22 15:05:09,500 - WARNING - 21 images failed to download
+2026-04-22 15:05:09,500 - INFO - [1/18] store=1220111093 subcat=2
+2026-04-22 15:05:09,500 - INFO -   Processing [category=2]: IMG-MO30I1R8-6J1W.jpg
+2026-04-22 15:05:17,262 - WARNING -   [LLM] Non-JSON response: ```json
+{
+  "detections": [
+    {
+      "class_name": "MT_RACK_DISPLAY",
+      "class_id": 1087,
+      "result": "Y",
+      "confidence": 85
+    },
+    {
+      "class_name": "POSTER",
+      "class_id"
+2026-04-22 15:05:17,262 - INFO -   LLM returned 0 class keys for IMG-MO30I1R8-6J1W.jpg (0 detected as Y)
+2026-04-22 15:05:17,805 - INFO - [2/18] store=1220111093 subcat=1
+2026-04-22 15:05:17,805 - INFO -   Processing [category=1]: IMG-MO30I0CT-2FEF.jpg
+2026-04-22 15:05:23,317 - WARNING -   [LLM] Non-JSON response: {
+  "detections": [
+    {
+      "class_name": "POSTER",
+      "class_id": 1019,
+      "result": "Y",
+      "confidence": 90
+    },
+    {
+      "class_name": "STREAMER",
+      "class_id": 1020,
+      "
+2026-04-22 15:05:23,317 - INFO -   LLM returned 0 class keys for IMG-MO30I0CT-2FEF.jpg (0 detected as Y)
+2026-04-22 15:05:23,446 - INFO - [3/18] store=1220111093 subcat=2
+2026-04-22 15:05:23,446 - INFO -   Processing [category=2]: IMG-MO30I2G3-NDBM.jpg
+2026-04-22 15:05:29,584 - WARNING -   [LLM] Non-JSON response: ```json
+{
+  "detections": [
+    {
+      "class_name": "POSTER",
+      "class_id": 1019,
+      "result": "N",
+      "confidence": 0
+    },
+    {
+      "class_name": "STREAMER",
+      "class_id": 1020,
+
+2026-04-22 15:05:29,597 - INFO -   LLM returned 0 class keys for IMG-MO30I2G3-NDBM.jpg (0 detected as Y)
+2026-04-22 15:05:30,067 - INFO - [4/18] store=1220111093 subcat=1
+2026-04-22 15:05:30,067 - INFO -   Processing [category=1]: IMG-MO30I13Y-83S0.jpg
+2026-04-22 15:05:35,780 - WARNING -   [LLM] Non-JSON response: ```json
+{
+  "detections": [
+    {
+      "class_name": "MT_RACK_DISPLAY",
+      "class_id": 1087,
+      "result": "Y",
+      "confidence": 85
+    },
+    {
+      "class_name": "POSTER",
+      "class_id"
+2026-04-22 15:05:35,780 - INFO -   LLM returned 0 class keys for IMG-MO30I13Y-83S0.jpg (0 detected as Y)
+2026-04-22 15:05:35,900 - INFO - [5/18] store=1220111097 subcat=2
+2026-04-22 15:05:35,900 - INFO -   Processing [category=2]: IMG-MO30IKAP-UE4B.jpg
+2026-04-22 15:05:42,217 - WARNING -   [LLM] Non-JSON response: {
+  "detections": [
+    {
+      "class_name": "MT_RACK_DISPLAY",
+      "class_id": 1087,
+      "result": "Y",
+      "confidence": 85
+    },
+    {
+      "class_name": "DANGLER",
+      "class_id": 1081,
+2026-04-22 15:05:42,217 - INFO -   LLM returned 0 class keys for IMG-MO30IKAP-UE4B.jpg (0 detected as Y)
+2026-04-22 15:05:42,718 - INFO - [6/18] store=1220111097 subcat=1
+2026-04-22 15:05:42,718 - INFO -   Processing [category=1]: IMG-MO30II6N-RIHY.jpg
+2026-04-22 15:05:49,208 - WARNING -   [LLM] Non-JSON response: ```json
+{
+  "detections": [
+    {
+      "class_name": "STREAMER",
+      "class_id": 1020,
+      "result": "Y",
+      "confidence": 90
+    },
+    {
+      "class_name": "POSTER",
+      "class_id": 1019,
+2026-04-22 15:05:49,208 - INFO -   LLM returned 0 class keys for IMG-MO30II6N-RIHY.jpg (0 detected as Y)
+2026-04-22 15:05:49,701 - INFO - [7/18] store=1220111097 subcat=1
+2026-04-22 15:05:49,701 - INFO -   Processing [category=1]: IMG-MO30IIWE-W6UB.jpg
+2026-04-22 15:14:39,576 - INFO - Loaded config from config.json
+2026-04-22 15:14:39,576 - INFO - Loaded prompt from data/prompts/extended_group1.txt
+2026-04-22 15:14:39,576 - INFO - ============================================================
+2026-04-22 15:14:39,576 - INFO - LLM ACTIVATION RE-SCORER STARTING
+2026-04-22 15:14:39,576 - INFO -   Model        : gpt-4o
+2026-04-22 15:14:39,576 - INFO -   Max tokens   : 2048
+2026-04-22 15:14:39,576 - INFO -   Threshold    : activation_score < 10
+2026-04-22 15:14:39,576 - INFO -   Categories   : (1, 2)
+2026-04-22 15:14:39,576 - INFO -   Prompt file  : data/prompts/extended_group1.txt
+2026-04-22 15:14:39,576 - INFO - ============================================================
+2026-04-22 15:14:41,285 - INFO - Found 7 stores with activation_score < 10 in 4/2026
+2026-04-22 15:14:42,835 - INFO - Found 39 images across 7 stores (category_id IN (1, 2))
+2026-04-22 15:14:44,142 - INFO - Using stagingid: 246
+2026-04-22 15:14:44,314 - INFO - Temp dir: C:\Users\asus\AppData\Local\Temp\tmp6rbsk92r
+2026-04-22 15:14:44,732 - WARNING - File not found in S3: img_1767962143293_7177.jpg
+2026-04-22 15:14:44,822 - WARNING - File not found in S3: img_1767962141762_9843.jpg
+2026-04-22 15:14:44,892 - WARNING - File not found in S3: img_1767962144812_9566.jpg
+2026-04-22 15:14:44,972 - WARNING - File not found in S3: img_1767962146256_4806.jpg
+2026-04-22 15:14:46,731 - WARNING - File not found in S3: img_1768926561281_8029.jpg
+2026-04-22 15:14:46,802 - WARNING - File not found in S3: img_1768926556421_2855.jpg
+2026-04-22 15:14:46,892 - WARNING - File not found in S3: img_1768926554602_3806.jpg
+2026-04-22 15:14:46,972 - WARNING - File not found in S3: img_1768926559862_3078.jpg
+2026-04-22 15:14:47,342 - INFO - Downloaded 10/39 images
+2026-04-22 15:14:47,425 - WARNING - File not found in S3: img_1768926537681_7773.jpg
+2026-04-22 15:14:47,511 - WARNING - File not found in S3: img_1768926536231_5679.jpg
+2026-04-22 15:14:47,592 - WARNING - File not found in S3: img_1768926540739_3730.jpg
+2026-04-22 15:14:47,672 - WARNING - File not found in S3: img_1768926539366_8204.jpg
+2026-04-22 15:14:48,102 - WARNING - File not found in S3: img_1768300817562_4331.jpg
+2026-04-22 15:14:48,192 - WARNING - File not found in S3: img_1768300823795_6875.jpg
+2026-04-22 15:14:48,277 - WARNING - File not found in S3: img_1768300820637_4627.jpg
+2026-04-22 15:14:48,362 - WARNING - File not found in S3: img_1768300819185_1800.jpg
+2026-04-22 15:14:48,438 - WARNING - File not found in S3: img_1768300816190_4358.jpg
+2026-04-22 15:14:49,382 - WARNING - File not found in S3: img_1767618606487_4173.jpg
+2026-04-22 15:14:49,462 - WARNING - File not found in S3: img_1767618600211_8659.jpg
+2026-04-22 15:14:49,558 - WARNING - File not found in S3: img_1767618604395_3909.jpg
+2026-04-22 15:14:49,642 - WARNING - File not found in S3: img_1767618602270_5631.jpg
+2026-04-22 15:14:50,042 - INFO - Download complete: 18/39 successful, 21 failed
+2026-04-22 15:14:50,042 - WARNING - 21 images failed to download
+2026-04-22 15:14:50,042 - INFO - [1/18] store=1220111093 cat=2
+2026-04-22 15:14:50,042 - INFO -   Processing [category=2]: IMG-MO30I1R8-6J1W.jpg
+2026-04-22 15:14:59,551 - INFO -   LLM returned 19 class keys for IMG-MO30I1R8-6J1W.jpg (1 detected as Y)
+2026-04-22 15:15:00,090 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO30I1R8-6J1W.jpg
+2026-04-22 15:15:00,090 - INFO - [2/18] store=1220111093 cat=1
+2026-04-22 15:15:00,090 - INFO -   Processing [category=1]: IMG-MO30I0CT-2FEF.jpg
+2026-04-22 15:15:07,049 - INFO -   LLM returned 19 class keys for IMG-MO30I0CT-2FEF.jpg (2 detected as Y)
+2026-04-22 15:15:07,599 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO30I0CT-2FEF.jpg
+2026-04-22 15:15:07,599 - INFO - [3/18] store=1220111093 cat=2
+2026-04-22 15:15:07,599 - INFO -   Processing [category=2]: IMG-MO30I2G3-NDBM.jpg
+2026-04-22 15:15:15,672 - INFO -   LLM returned 19 class keys for IMG-MO30I2G3-NDBM.jpg (0 detected as Y)
+2026-04-22 15:15:16,233 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO30I2G3-NDBM.jpg
+2026-04-22 15:15:16,233 - INFO - [4/18] store=1220111093 cat=1
+2026-04-22 15:15:16,233 - INFO -   Processing [category=1]: IMG-MO30I13Y-83S0.jpg
+2026-04-22 15:15:24,017 - INFO -   LLM returned 19 class keys for IMG-MO30I13Y-83S0.jpg (0 detected as Y)
+2026-04-22 15:15:24,512 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO30I13Y-83S0.jpg
+2026-04-22 15:15:24,512 - INFO - [5/18] store=1220111097 cat=2
+2026-04-22 15:15:24,512 - INFO -   Processing [category=2]: IMG-MO30IKAP-UE4B.jpg
+2026-04-22 15:15:31,618 - INFO -   LLM returned 19 class keys for IMG-MO30IKAP-UE4B.jpg (3 detected as Y)
+2026-04-22 15:15:32,138 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO30IKAP-UE4B.jpg
+2026-04-22 15:15:32,138 - INFO - [6/18] store=1220111097 cat=1
+2026-04-22 15:15:32,138 - INFO -   Processing [category=1]: IMG-MO30II6N-RIHY.jpg
+2026-04-22 15:15:39,193 - INFO -   LLM returned 19 class keys for IMG-MO30II6N-RIHY.jpg (1 detected as Y)
+2026-04-22 15:15:39,688 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO30II6N-RIHY.jpg
+2026-04-22 15:15:39,688 - INFO - [7/18] store=1220111097 cat=1
+2026-04-22 15:15:39,704 - INFO -   Processing [category=1]: IMG-MO30IIWE-W6UB.jpg
+2026-04-22 15:15:47,894 - INFO -   LLM returned 19 class keys for IMG-MO30IIWE-W6UB.jpg (1 detected as Y)
+2026-04-22 15:15:48,365 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO30IIWE-W6UB.jpg
+2026-04-22 15:15:48,366 - INFO - [8/18] store=1220111097 cat=2
+2026-04-22 15:15:48,366 - INFO -   Processing [category=2]: IMG-MO30IJMK-E7EP.jpg
+2026-04-22 15:15:55,850 - INFO -   LLM returned 19 class keys for IMG-MO30IJMK-E7EP.jpg (1 detected as Y)
+2026-04-22 15:15:56,452 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO30IJMK-E7EP.jpg
+2026-04-22 15:15:56,452 - INFO - [9/18] store=1220111130 cat=1
+2026-04-22 15:15:56,452 - INFO -   Processing [category=1]: IMG-MO2W6U48-1AMB.jpg
+2026-04-22 15:16:03,779 - INFO -   LLM returned 19 class keys for IMG-MO2W6U48-1AMB.jpg (0 detected as Y)
+2026-04-22 15:16:04,304 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO2W6U48-1AMB.jpg
+2026-04-22 15:16:04,304 - INFO - [10/18] store=1220111130 cat=2
+2026-04-22 15:16:04,304 - INFO -   Processing [category=2]: IMG-MO2W6V3V-TD2X.jpg
+2026-04-22 15:16:12,386 - INFO -   LLM returned 19 class keys for IMG-MO2W6V3V-TD2X.jpg (1 detected as Y)
+2026-04-22 15:16:12,907 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO2W6V3V-TD2X.jpg
+2026-04-22 15:16:12,907 - INFO - [11/18] store=1220111131 cat=1
+2026-04-22 15:16:12,907 - INFO -   Processing [category=1]: IMG-MO2W80DF-1FKO.jpg
+2026-04-22 15:16:21,661 - INFO -   LLM returned 19 class keys for IMG-MO2W80DF-1FKO.jpg (0 detected as Y)
+2026-04-22 15:16:22,161 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO2W80DF-1FKO.jpg
+2026-04-22 15:16:22,161 - INFO - [12/18] store=1220111131 cat=2
+2026-04-22 15:16:22,161 - INFO -   Processing [category=2]: IMG-MO2W8177-JCW4.jpg
+2026-04-22 15:16:29,220 - INFO -   LLM returned 19 class keys for IMG-MO2W8177-JCW4.jpg (1 detected as Y)
+2026-04-22 15:16:29,683 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO2W8177-JCW4.jpg
+2026-04-22 15:16:29,683 - INFO - [13/18] store=3110111722 cat=2
+2026-04-22 15:16:29,683 - INFO -   Processing [category=2]: IMG-MNLM8OK5-VRJY.jpg
+2026-04-22 15:16:37,258 - INFO -   LLM returned 19 class keys for IMG-MNLM8OK5-VRJY.jpg (0 detected as Y)
+2026-04-22 15:16:37,713 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MNLM8OK5-VRJY.jpg
+2026-04-22 15:16:37,713 - INFO - [14/18] store=3110111722 cat=1
+2026-04-22 15:16:37,713 - INFO -   Processing [category=1]: IMG-MNLM8PJT-BU6V.jpg
+2026-04-22 15:16:45,132 - INFO -   LLM returned 19 class keys for IMG-MNLM8PJT-BU6V.jpg (0 detected as Y)
+2026-04-22 15:16:45,589 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MNLM8PJT-BU6V.jpg
+2026-04-22 15:16:45,589 - INFO - [15/18] store=5220110115 cat=2
+2026-04-22 15:16:45,589 - INFO -   Processing [category=2]: IMG-MO1HJNT4-X2P6.jpg
+2026-04-22 15:16:53,407 - INFO -   LLM returned 19 class keys for IMG-MO1HJNT4-X2P6.jpg (0 detected as Y)
+2026-04-22 15:16:53,869 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO1HJNT4-X2P6.jpg
+2026-04-22 15:16:53,869 - INFO - [16/18] store=5220110115 cat=1
+2026-04-22 15:16:53,869 - INFO -   Processing [category=1]: IMG-MO1HJN84-PMPG.jpg
+2026-04-22 15:17:00,606 - INFO -   LLM returned 19 class keys for IMG-MO1HJN84-PMPG.jpg (0 detected as Y)
+2026-04-22 15:17:01,088 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO1HJN84-PMPG.jpg
+2026-04-22 15:17:01,088 - INFO - [17/18] store=5220110273 cat=2
+2026-04-22 15:17:01,088 - INFO -   Processing [category=2]: IMG-MO1HKJX2-OBKZ.jpg
+2026-04-22 15:17:08,993 - INFO -   LLM returned 19 class keys for IMG-MO1HKJX2-OBKZ.jpg (2 detected as Y)
+2026-04-22 15:17:09,452 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO1HKJX2-OBKZ.jpg
+2026-04-22 15:17:09,452 - INFO - [18/18] store=5220110273 cat=1
+2026-04-22 15:17:09,452 - INFO -   Processing [category=1]: IMG-MO1HKEKT-LFXF.jpg
+2026-04-22 15:17:16,314 - INFO -   LLM returned 19 class keys for IMG-MO1HKEKT-LFXF.jpg (1 detected as Y)
+2026-04-22 15:17:16,840 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_246/IMG-MO1HKEKT-LFXF.jpg
+2026-04-22 15:17:16,840 - INFO - ============================================================
+2026-04-22 15:17:16,840 - INFO - LLM RESCORER STATISTICS:
+2026-04-22 15:17:16,840 - INFO -   Stores queried      : 7
+2026-04-22 15:17:16,840 - INFO -   Images downloaded   : 18
+2026-04-22 15:17:16,840 - INFO -   Images failed DL    : 21
+2026-04-22 15:17:16,840 - INFO -   Result rows raw     : 90
+2026-04-22 15:17:16,840 - INFO -   stagingid           : 246
+2026-04-22 15:17:16,840 - INFO - ============================================================
+2026-04-22 15:17:18,602 - INFO - Max existing rowid for stagingid 246: 0 -- new rows start from 1
+2026-04-22 15:17:19,079 - INFO - CSV written -> outputs/llm_rescorer_results.csv  (90 rows)
+2026-04-22 15:17:28,701 - INFO - Inserted rows 1-20 of 90
+2026-04-22 15:17:38,431 - INFO - Inserted rows 21-40 of 90
+2026-04-22 15:17:48,174 - INFO - Inserted rows 41-60 of 90
+2026-04-22 15:17:57,914 - INFO - Inserted rows 61-80 of 90
+2026-04-22 15:18:03,075 - INFO - Inserted rows 81-90 of 90
+2026-04-22 15:18:03,075 - INFO - Total inserted: 90 rows (stagingid=246)
+2026-04-22 15:18:03,535 - INFO - DB insert completed.
+2026-04-22 15:18:03,938 - INFO - CSV uploaded to S3 -> ModelResults/LLMRescore_246/llm_rescorer_results.csv
+2026-04-22 15:18:03,942 - INFO - ============================================================
+2026-04-22 15:18:03,942 - INFO - LLM RE-SCORER COMPLETE  |  stagingid=246
+2026-04-22 15:18:03,942 - INFO -   Final result rows inserted : 90
+2026-04-22 15:18:03,943 - INFO - ============================================================
+2026-04-22 15:27:47,304 - INFO - Loaded config from config.json
+2026-04-22 15:27:47,304 - INFO - Loaded prompt from data/prompts/extended_group1.txt
+2026-04-22 15:27:47,304 - INFO - ============================================================
+2026-04-22 15:27:47,304 - INFO - LLM ACTIVATION RE-SCORER STARTING
+2026-04-22 15:27:47,304 - INFO -   Model        : gpt-4o
+2026-04-22 15:27:47,304 - INFO -   Max tokens   : 2048
+2026-04-22 15:27:47,304 - INFO -   Threshold    : activation_score < 10
+2026-04-22 15:27:47,304 - INFO -   Categories   : (1, 2)
+2026-04-22 15:27:47,317 - INFO -   Prompt file  : data/prompts/extended_group1.txt
+2026-04-22 15:27:47,317 - INFO - ============================================================
+2026-04-22 15:27:49,018 - INFO - Found 7 stores with activation_score < 10 in 4/2026
+2026-04-22 15:27:50,626 - INFO - Found 39 images across 7 stores (category_id IN (1, 2))
+2026-04-22 15:27:52,048 - INFO - Using stagingid: 247
+2026-04-22 15:27:52,234 - INFO - Temp dir: C:\Users\asus\AppData\Local\Temp\tmpljnatmej
+2026-04-22 15:27:52,647 - WARNING - File not found in S3: img_1767962143293_7177.jpg
+2026-04-22 15:27:52,739 - WARNING - File not found in S3: img_1767962141762_9843.jpg
+2026-04-22 15:27:52,836 - WARNING - File not found in S3: img_1767962144812_9566.jpg
+2026-04-22 15:27:52,920 - WARNING - File not found in S3: img_1767962146256_4806.jpg
+2026-04-22 15:27:54,797 - WARNING - File not found in S3: img_1768926561281_8029.jpg
+2026-04-22 15:27:54,877 - WARNING - File not found in S3: img_1768926556421_2855.jpg
+2026-04-22 15:27:54,962 - WARNING - File not found in S3: img_1768926554602_3806.jpg
+2026-04-22 15:27:55,050 - WARNING - File not found in S3: img_1768926559862_3078.jpg
+2026-04-22 15:27:55,387 - INFO - Downloaded 10/39 images
+2026-04-22 15:27:55,467 - WARNING - File not found in S3: img_1768926537681_7773.jpg
+2026-04-22 15:27:55,566 - WARNING - File not found in S3: img_1768926536231_5679.jpg
+2026-04-22 15:27:55,652 - WARNING - File not found in S3: img_1768926540739_3730.jpg
+2026-04-22 15:27:55,738 - WARNING - File not found in S3: img_1768926539366_8204.jpg
+2026-04-22 15:27:56,132 - WARNING - File not found in S3: img_1768300817562_4331.jpg
+2026-04-22 15:27:56,226 - WARNING - File not found in S3: img_1768300823795_6875.jpg
+2026-04-22 15:27:56,309 - WARNING - File not found in S3: img_1768300820637_4627.jpg
+2026-04-22 15:27:56,390 - WARNING - File not found in S3: img_1768300819185_1800.jpg
+2026-04-22 15:27:56,467 - WARNING - File not found in S3: img_1768300816190_4358.jpg
+2026-04-22 15:27:57,555 - WARNING - File not found in S3: img_1767618606487_4173.jpg
+2026-04-22 15:27:57,655 - WARNING - File not found in S3: img_1767618600211_8659.jpg
+2026-04-22 15:27:57,735 - WARNING - File not found in S3: img_1767618604395_3909.jpg
+2026-04-22 15:27:57,835 - WARNING - File not found in S3: img_1767618602270_5631.jpg
+2026-04-22 15:27:58,274 - INFO - Download complete: 18/39 successful, 21 failed
+2026-04-22 15:27:58,274 - WARNING - 21 images failed to download
+2026-04-22 15:27:58,274 - INFO - [1/18] store=1220111093 cat=2
+2026-04-22 15:27:58,274 - INFO -   Processing [category=2]: IMG-MO30I1R8-6J1W.jpg
+2026-04-22 15:28:05,259 - INFO -   LLM returned 19 class keys for IMG-MO30I1R8-6J1W.jpg (1 detected as Y)
+2026-04-22 15:28:05,799 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO30I1R8-6J1W.jpg
+2026-04-22 15:28:05,799 - INFO - [2/18] store=1220111093 cat=1
+2026-04-22 15:28:05,799 - INFO -   Processing [category=1]: IMG-MO30I0CT-2FEF.jpg
+2026-04-22 15:28:13,421 - INFO -   LLM returned 19 class keys for IMG-MO30I0CT-2FEF.jpg (1 detected as Y)
+2026-04-22 15:28:13,932 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO30I0CT-2FEF.jpg
+2026-04-22 15:28:13,932 - INFO - [3/18] store=1220111093 cat=2
+2026-04-22 15:28:13,932 - INFO -   Processing [category=2]: IMG-MO30I2G3-NDBM.jpg
+2026-04-22 15:28:21,045 - INFO -   LLM returned 19 class keys for IMG-MO30I2G3-NDBM.jpg (0 detected as Y)
+2026-04-22 15:28:21,566 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO30I2G3-NDBM.jpg
+2026-04-22 15:28:21,566 - INFO - [4/18] store=1220111093 cat=1
+2026-04-22 15:28:21,566 - INFO -   Processing [category=1]: IMG-MO30I13Y-83S0.jpg
+2026-04-22 15:28:28,300 - INFO -   LLM returned 19 class keys for IMG-MO30I13Y-83S0.jpg (1 detected as Y)
+2026-04-22 15:28:28,778 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO30I13Y-83S0.jpg
+2026-04-22 15:28:28,778 - INFO - [5/18] store=1220111097 cat=2
+2026-04-22 15:28:28,778 - INFO -   Processing [category=2]: IMG-MO30IKAP-UE4B.jpg
+2026-04-22 15:28:36,458 - INFO -   LLM returned 19 class keys for IMG-MO30IKAP-UE4B.jpg (2 detected as Y)
+2026-04-22 15:28:36,964 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO30IKAP-UE4B.jpg
+2026-04-22 15:28:36,964 - INFO - [6/18] store=1220111097 cat=1
+2026-04-22 15:28:36,964 - INFO -   Processing [category=1]: IMG-MO30II6N-RIHY.jpg
+2026-04-22 15:28:44,895 - INFO -   LLM returned 19 class keys for IMG-MO30II6N-RIHY.jpg (1 detected as Y)
+2026-04-22 15:28:45,370 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO30II6N-RIHY.jpg
+2026-04-22 15:28:45,370 - INFO - [7/18] store=1220111097 cat=1
+2026-04-22 15:28:45,386 - INFO -   Processing [category=1]: IMG-MO30IIWE-W6UB.jpg
+2026-04-22 15:28:52,693 - INFO -   LLM returned 19 class keys for IMG-MO30IIWE-W6UB.jpg (1 detected as Y)
+2026-04-22 15:28:53,189 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO30IIWE-W6UB.jpg
+2026-04-22 15:28:53,189 - INFO - [8/18] store=1220111097 cat=2
+2026-04-22 15:28:53,189 - INFO -   Processing [category=2]: IMG-MO30IJMK-E7EP.jpg
+2026-04-22 15:28:59,981 - INFO -   LLM returned 19 class keys for IMG-MO30IJMK-E7EP.jpg (1 detected as Y)
+2026-04-22 15:29:00,515 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO30IJMK-E7EP.jpg
+2026-04-22 15:29:00,515 - INFO - [9/18] store=1220111130 cat=1
+2026-04-22 15:29:00,515 - INFO -   Processing [category=1]: IMG-MO2W6U48-1AMB.jpg
+2026-04-22 15:29:07,564 - INFO -   LLM returned 19 class keys for IMG-MO2W6U48-1AMB.jpg (0 detected as Y)
+2026-04-22 15:29:08,529 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO2W6U48-1AMB.jpg
+2026-04-22 15:29:08,529 - INFO - [10/18] store=1220111130 cat=2
+2026-04-22 15:29:08,529 - INFO -   Processing [category=2]: IMG-MO2W6V3V-TD2X.jpg
+2026-04-22 15:29:18,400 - INFO -   LLM returned 19 class keys for IMG-MO2W6V3V-TD2X.jpg (2 detected as Y)
+2026-04-22 15:29:18,911 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO2W6V3V-TD2X.jpg
+2026-04-22 15:29:18,911 - INFO - [11/18] store=1220111131 cat=1
+2026-04-22 15:29:18,911 - INFO -   Processing [category=1]: IMG-MO2W80DF-1FKO.jpg
+2026-04-22 15:29:28,579 - INFO -   LLM returned 19 class keys for IMG-MO2W80DF-1FKO.jpg (0 detected as Y)
+2026-04-22 15:29:29,079 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO2W80DF-1FKO.jpg
+2026-04-22 15:29:29,083 - INFO - [12/18] store=1220111131 cat=2
+2026-04-22 15:29:29,083 - INFO -   Processing [category=2]: IMG-MO2W8177-JCW4.jpg
+2026-04-22 15:29:37,100 - INFO -   LLM returned 19 class keys for IMG-MO2W8177-JCW4.jpg (1 detected as Y)
+2026-04-22 15:29:37,605 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO2W8177-JCW4.jpg
+2026-04-22 15:29:37,605 - INFO - [13/18] store=3110111722 cat=2
+2026-04-22 15:29:37,605 - INFO -   Processing [category=2]: IMG-MNLM8OK5-VRJY.jpg
+2026-04-22 15:29:49,664 - INFO -   LLM returned 19 class keys for IMG-MNLM8OK5-VRJY.jpg (0 detected as Y)
+2026-04-22 15:29:50,127 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MNLM8OK5-VRJY.jpg
+2026-04-22 15:29:50,127 - INFO - [14/18] store=3110111722 cat=1
+2026-04-22 15:29:50,127 - INFO -   Processing [category=1]: IMG-MNLM8PJT-BU6V.jpg
+2026-04-22 15:29:56,996 - INFO -   LLM returned 19 class keys for IMG-MNLM8PJT-BU6V.jpg (0 detected as Y)
+2026-04-22 15:29:57,439 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MNLM8PJT-BU6V.jpg
+2026-04-22 15:29:57,439 - INFO - [15/18] store=5220110115 cat=2
+2026-04-22 15:29:57,439 - INFO -   Processing [category=2]: IMG-MO1HJNT4-X2P6.jpg
+2026-04-22 15:30:05,734 - INFO -   LLM returned 19 class keys for IMG-MO1HJNT4-X2P6.jpg (0 detected as Y)
+2026-04-22 15:30:06,219 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO1HJNT4-X2P6.jpg
+2026-04-22 15:30:06,219 - INFO - [16/18] store=5220110115 cat=1
+2026-04-22 15:30:06,219 - INFO -   Processing [category=1]: IMG-MO1HJN84-PMPG.jpg
+2026-04-22 15:30:14,938 - INFO -   LLM returned 19 class keys for IMG-MO1HJN84-PMPG.jpg (0 detected as Y)
+2026-04-22 15:30:15,400 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO1HJN84-PMPG.jpg
+2026-04-22 15:30:15,402 - INFO - [17/18] store=5220110273 cat=2
+2026-04-22 15:30:15,402 - INFO -   Processing [category=2]: IMG-MO1HKJX2-OBKZ.jpg
+2026-04-22 15:30:23,589 - INFO -   LLM returned 19 class keys for IMG-MO1HKJX2-OBKZ.jpg (2 detected as Y)
+2026-04-22 15:30:24,079 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO1HKJX2-OBKZ.jpg
+2026-04-22 15:30:24,079 - INFO - [18/18] store=5220110273 cat=1
+2026-04-22 15:30:24,079 - INFO -   Processing [category=1]: IMG-MO1HKEKT-LFXF.jpg
+2026-04-22 15:30:32,165 - INFO -   LLM returned 19 class keys for IMG-MO1HKEKT-LFXF.jpg (1 detected as Y)
+2026-04-22 15:30:32,668 - INFO -   Uploaded annotated image -> ModelResults/LLMRescore_247/IMG-MO1HKEKT-LFXF.jpg
+2026-04-22 15:30:32,668 - INFO - ============================================================
+2026-04-22 15:30:32,668 - INFO - LLM RESCORER STATISTICS:
+2026-04-22 15:30:32,668 - INFO -   Stores queried      : 7
+2026-04-22 15:30:32,668 - INFO -   Images downloaded   : 18
+2026-04-22 15:30:32,668 - INFO -   Images failed DL    : 21
+2026-04-22 15:30:32,668 - INFO -   Result rows raw     : 342
+2026-04-22 15:30:32,668 - INFO -   stagingid           : 247
+2026-04-22 15:30:32,668 - INFO - ============================================================
+2026-04-22 15:30:34,534 - INFO - Max existing rowid for stagingid 247: 0 -- new rows start from 1
+2026-04-22 15:30:35,021 - INFO - CSV written -> outputs/llm_rescorer_results.csv  (342 rows)
+2026-04-22 15:30:45,214 - INFO - Inserted rows 1-20 of 342
+2026-04-22 15:30:55,521 - INFO - Inserted rows 21-40 of 342
+2026-04-22 15:31:05,832 - INFO - Inserted rows 41-60 of 342
+2026-04-22 15:31:16,205 - INFO - Inserted rows 61-80 of 342
+2026-04-22 15:31:26,494 - INFO - Inserted rows 81-100 of 342
+2026-04-22 15:31:36,799 - INFO - Inserted rows 101-120 of 342
+2026-04-22 15:31:47,124 - INFO - Inserted rows 121-140 of 342
+2026-04-22 15:31:57,407 - INFO - Inserted rows 141-160 of 342
+2026-04-22 15:32:07,717 - INFO - Inserted rows 161-180 of 342
+2026-04-22 15:32:18,040 - INFO - Inserted rows 181-200 of 342
+2026-04-22 15:32:28,344 - INFO - Inserted rows 201-220 of 342
+2026-04-22 15:32:38,844 - INFO - Inserted rows 221-240 of 342
+2026-04-22 15:32:49,496 - INFO - Inserted rows 241-260 of 342
+2026-04-22 15:33:00,170 - INFO - Inserted rows 261-280 of 342
+2026-04-22 15:33:10,834 - INFO - Inserted rows 281-300 of 342
+2026-04-22 15:33:21,786 - INFO - Inserted rows 301-320 of 342
+2026-04-22 15:33:32,443 - INFO - Inserted rows 321-340 of 342
+2026-04-22 15:33:34,109 - INFO - Inserted rows 341-342 of 342
+2026-04-22 15:33:34,109 - INFO - Total inserted: 342 rows (stagingid=247)
+2026-04-22 15:33:34,607 - INFO - DB insert completed.
+2026-04-22 15:33:35,067 - INFO - CSV uploaded to S3 -> ModelResults/LLMRescore_247/llm_rescorer_results.csv
+2026-04-22 15:33:35,068 - INFO - ============================================================
+2026-04-22 15:33:35,072 - INFO - LLM RE-SCORER COMPLETE  |  stagingid=247
+2026-04-22 15:33:35,072 - INFO -   Final result rows inserted : 342
+2026-04-22 15:33:35,072 - INFO - ============================================================
